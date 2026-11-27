@@ -1,0 +1,32 @@
+@'
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Application cache
+.cache/
+
+# Captured API responses and exports
+*.har
+restaurants*.json
+wolt_items*.csv
+
+# Experimental scripts
+test_wolt*.py
+
+# Credentials and local configuration
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Archives
+*.zip
+
+# IDE and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+'@ | Set-Content .gitignore
